@@ -9,11 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-6.4-ff1f8e?style=flat-square&labelColor=1d0f1c">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.8_estrito-ff4f6d?style=flat-square&labelColor=1d0f1c">
-  <img alt="GSAP" src="https://img.shields.io/badge/GSAP-3.13-ff6a1a?style=flat-square&labelColor=1d0f1c">
-  <img alt="MapLibre GL" src="https://img.shields.io/badge/MapLibre_GL-6.18-ffb26b?style=flat-square&labelColor=1d0f1c">
-  <img alt="Sem framework" src="https://img.shields.io/badge/sem_framework-HTML_%2B_TS-9b5cff?style=flat-square&labelColor=1d0f1c">
+  <img src="docs/readme/selos.png" alt="Vite 6.4 · TypeScript 5.8 estrito · GSAP 3.13 · MapLibre GL 6.18 · Sem framework, HTML + TS" height="30">
 </p>
 
 <p align="center">
