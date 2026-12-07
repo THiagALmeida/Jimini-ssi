@@ -186,21 +186,7 @@ O palco dos grupos vem logo depois da abertura porque o público compra pelo gru
 
 <img src="docs/readme/divisor.png" alt="" width="100%">
 
-## Colocar no ar
 
-Antes de publicar, ajuste estes pontos com os dados da loja:
-
-- [ ] **Contatos**: número do WhatsApp (`WHATS`) e perfil do Instagram (`INSTAGRAM`) em `src/main.ts`.
-- [ ] **Catálogo**: nomes, preços e estoque definitivos em `src/data.ts`.
-- [ ] **Fotos**: fotos dos produtos da loja em `assets-src/produtos/<id>/`. Seis produtos já usam foto real (capas de álbum e lightstick); veja `CREDITOS.md`.
-- [ ] **Pagamento**: integração com o meio de pagamento (por exemplo, Mercado Pago). O pedido só deve contar como venda depois que o servidor confirmar o pagamento, e os cupons também devem ser validados no servidor.
-- [ ] **Prazo de envio**: confirmar o prazo real de despacho exibido no site.
-- [ ] **Google Analytics 4**: instalar o `gtag` com o ID da loja.
-- [ ] **Políticas**: páginas de privacidade, trocas e devoluções.
-- [ ] **Hospedagem**: publicar o `dist/` (Vercel, Netlify ou similar).
-
-> [!IMPORTANT]
-> **Imagens de artistas.** As fotos de divulgação dos grupos pertencem aos fotógrafos e às agências, e mostram pessoas reais. Em uso comercial, prefira as fotos liberadas pelos distribuidores oficiais para revenda ou peça autorização. O site informa, no rodapé, que a loja é independente e não tem vínculo com os artistas nem com as agências. Detalhes em [`CREDITOS.md`](CREDITOS.md).
 
 <img src="docs/readme/divisor.png" alt="" width="100%">
 
