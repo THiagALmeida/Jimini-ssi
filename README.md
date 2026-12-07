@@ -184,7 +184,7 @@ As dependências são instaladas em versão exata e sem rodar scripts de pacotes
 
 O palco dos grupos vem logo depois da abertura porque o público compra pelo grupo de que é fã: primeiro o grupo, depois o catálogo dele.
 
-<img src="docs/readme/divisor.png" alt="" width="100%">
+
 
 
 
